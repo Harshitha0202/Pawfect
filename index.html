@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawfect Store</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="https://images-platform.99static.com/SREs1a62JXpN_C7Q7h1emdw_fok=/0x0:960x960/500x500/top/smart/99designs-contests-attachments/116/116943/attachment_116943375" alt="Pawfect Grooming" width="50" height="50">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="ABOUT US.html">ABOUT US</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="service.html">Dog Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="catservices.html">Cat Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="diet.html">DIET</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="BLOG.html">BLOG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="donation.html">DONATION</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Home Section -->
+  <section id="home" class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1 style="color: black;">Welcome to Pawfect Store</h1>
+      <p style="color: black;">Your trusted dog grooming services!</p>
+      <a href="service.html" class="btn btn-light btn-lg">Explore Services</a>
+    </div>
+  </section>
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2  style="color: rebeccapurple;font-weight: bold;font-style: italic;"  class="text-center mb-4">Our Products</h2>
+      <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <!-- Carousel Items -->
+        <div class="carousel-inner">
+          <!-- First Slide -->
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4">
+                <img src="https://5.imimg.com/data5/XO/TP/QJ/SELLER-5050822/image.jpg" class="d-block w-100" alt="Product 1">
+              </div>
+              <div class="col-md-4">
+                <img src="https://thewittyminds.com/wp-content/uploads/2023/04/4918.545327868243_1445x-972x972-1.webp" class="d-block w-100" alt="Product 2">
+              </div>
+              <div class="col-md-4">
+                <img src="https://chalkandchuckles.com/cdn/shop/products/Pawfect.jpg?v=1658833269&width=750" class="d-block w-100" alt="Product 3">
+              </div>
+            </div>
+          </div>
+          <!-- Second Slide -->
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-4">
+                <img src="https://m.media-amazon.com/images/I/81uV6ygUp9L.jpg" class="d-block w-100" alt="Product 4">
+              </div>
+              <div class="col-md-4">
+                <img src="https://i.ebayimg.com/images/g/zCMAAOSwxnZlBnsU/s-l1200.jpg" class="d-block w-100" alt="Product 5">
+              </div>
+              <div class="col-md-4">
+                <img src="https://i.etsystatic.com/19827620/r/il/545909/2140148575/il_570xN.2140148575_qvzt.jpg" class="d-block w-100" alt="Product 6">
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+
+  <header class="py-1 bg-warning text-white text-center">
+    <h3 style="color: darkblue;">Store Details</h3>
+    <div class="container">
+    <ul class="list-unstyled">
+      <li><strong>Location:</strong> Hyderabad, Telangana</li>
+      <li><strong>Services:</strong> Pet grooming, boarding, and more.</li>
+      <li><strong>Contact:</strong> 123-456-7890</li>
+    </ul>
+   </div>
+  </header>
+<!-- Contact Section -->
+<section id="contact"  py-5>
+  <div class="container">
+    <h2 style="color: tomato ;font-weight: bold;font-size: 75px;" class="text-center mb-4 ">Review Us</h2>
+    <p style="color: black" class="text-center">We’d love to hear from you! Reach out for inquiries or to schedule a service.</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div style="color: black;font-size: 25px;" class="mb-3">
+            <label for="name" class="form-label">Your Name</label>
+            <input  type="text" class="form-control" id="name" required>
+          </div>
+          <div style="color: black;font-size: 25px;" class="mb-3">
+            <label for="email" class="form-label">Your Email</label>
+            <input type="email" class="form-control" id="email" required>
+          </div>
+          <div style="color: black;font-size: 25px;" class="mb-3">
+            <label for="message" class="form-label">Your Message</label>
+            <textarea class="form-control" id="message" rows="4" required></textarea>
+          </div  style="color: black;font-size: 25px;">
+        </form>
+        <a href="https://static.vecteezy.com/system/resources/previews/026/139/934/non_2x/successfully-sent-message-concept-illustration-flat-design-eps10-simple-and-modern-graphic-element-for-landing-page-ui-infographic-icon-pop-up-message-information-vector.jpg"><button  style="text-align: center;" type="submit" class="btn btn-danger  w-20px h-25px">Send Message</button><br></br> </a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Why People Trust Pawfect Section -->
+<section class="trust-section">
+  <div class="container">
+    <h2 style="color: black;">Why People Trust Pawfect</h2>
+    <p style="color: black;">We bring the best products and services to your furry friends. Here's why thousands of customers trust us!</p>
+    
+    <div class="button-container">
+      <!-- Button for Followers -->
+      <button class="btn btn-followers">Followers: 500k+</button>
+
+      <!-- Button for Pincode Coverage -->
+      <button class="btn btn-pincode">Pincode Coverage: 1000+</button>
+
+      <!-- Button for Years of Experience -->
+      <button class="btn btn-experience">Years of Experience: 10+</button>
+    </div>
+  </div>
+</section>
+<div class="container py-5">
+  <h2 style="color: navy;font-weight: bolder;" class="text-center mb-4">WORKS</h2>
+  <div class="row">
+    <!-- Video 1 -->
+    <div class="col-md-4 video-container">
+      <video controls="" src ="5968893-uhd_2160_3840_30fps.mp4" width="333">
+    </div>
+    <!-- Video 2 -->
+    <div class="col-md-4 video-container">
+      <video autoplay src ="7515910-hd_1080_1920_30fps.mp4" width="333">
+    </div>
+    <!-- Video 3 -->
+    <div class="col-md-4 video-container">
+      <video controls="" src ="5877829-hd_1080_1920_30fps.mp4" width="333">
+    </div>
+  </div>
+</div>
+<h2 style="text-align: center;font-size: 30px;background-color: aquamarine;">Customer Reviews</h2>
+    <h5 class="card-title">John Doe</h5>
+    <h6 class="card-subtitle mb-2 text-muted">★★★★☆</h6>
+    <p class="card-text">Great service! My dog was treated so well, and he looked amazing after the grooming session.</p><br>
+    <h5 class="card-title">Jane Smith</h5>
+    <h6 class="card-subtitle mb-2 text-muted">★★★★★</h6>
+    <p class="card-text">Amazing experience! The staff is very friendly and took great care of my cat. Highly recommend Pawfect Grooming.</p>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <div class="container">
+    <p>&copy; 2024 Pawfect Pet Store. All rights reserved.</p>
+    <a href="https://www.facebook.com" target="_blank" class="text-white me-2">Facebook</a>
+    <a href="https://www.twitter.com" target="_blank" class="text-white me-2">Twitter</a>
+    <a href="https://www.instagram.com" target="_blank" class="text-white me-2">Instagram</a>
+    <a href="https://www.linkedin.com" target="_blank" class="text-white">LinkedIn</a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

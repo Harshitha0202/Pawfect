@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drools Pet Store - Everything for Your Pet</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Drools Pet Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1>Welcome to Drools Pet Store</h1>
+      <p class="lead">Providing Quality Products and Care for Your Pets</p>
+      <a href="#products" class="btn btn-light btn-lg">Shop Now</a>
+    </div>
+  </header>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Us</h2>
+      <p>Drools Pet Store is your one-stop destination for high-quality pet products, expert advice, and compassionate care for your furry friends. Whether you’re shopping for food, toys, or grooming services, we are here to help you give your pets the love and care they deserve.</p>
+    </div>
+  </section>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Carousel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+</head>
+<body>
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Products</h2>
+      <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <!-- Carousel Items -->
+        <div class="carousel-inner">
+          <!-- First Slide -->
+          <div class="carousel-item active">
+            <div class="row">
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 1">
+                <p class="text-center mt-2">Product 1</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 2">
+                <p class="text-center mt-2">Product 2</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 3">
+                <p class="text-center mt-2">Product 3</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Slide -->
+          <div class="carousel-item">
+            <div class="row">
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 4">
+                <p class="text-center mt-2">Product 4</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 5">
+                <p class="text-center mt-2">Product 5</p>
+              </div>
+              <div class="col-md-4">
+                <img src="https://via.placeholder.com/300" class="d-block w-100" alt="Product 6">
+                <p class="text-center mt-2">Product 6</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Carousel - Scroll One at a Time</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+</head>
+<body>
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Products</h2>
+      <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="3"></button>
+          <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="4"></button>
+        </div>
+
+        <!-- Carousel Items -->
+        <div class="carousel-inner">
+          <!-- First Slide -->
+          <div class="carousel-item active">
+            <img src="https://via.placeholder.com/600x400" class="d-block w-100" alt="Product 1">
+            <p class="text-center mt-2">Product 1</p>
+          </div>
+
+          <!-- Second Slide -->
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/600x400" class="d-block w-100" alt="Product 2">
+            <p class="text-center mt-2">Product 2</p>
+          </div>
+
+          <!-- Third Slide -->
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/600x400" class="d-block w-100" alt="Product 3">
+            <p class="text-center mt-2">Product 3</p>
+          </div>
+
+          <!-- Fourth Slide -->
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/600x400" class="d-block w-100" alt="Product 4">
+            <p class="text-center mt-2">Product 4</p>
+          </div>
+
+          <!-- Fifth Slide -->
+          <div class="carousel-item">
+            <img src="https://via.placeholder.com/600x400" class="d-block w-100" alt="Product 5">
+            <p class="text-center mt-2">Product 5</p>
+          </div>
+        </div>
+
+        <!-- Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+  <!-- Services Section -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Our Services</h2>
+      <ul>
+        <li>Professional grooming for cats and dogs</li>
+        <li>Pet training and behavior workshops</li>
+        <li>Veterinary consultations</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Contact Us</h2>
+      <p class="text-center">We’d love to hear from you! Reach out for inquiries or to schedule a service.</p>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="trust" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Why People Trust Pawfect</h2>
+      <p class="text-center mb-5">
+        At Pawfect, we prioritize the health, happiness, and safety of your pets. Here's why pet owners trust us:
+      </p>
+  
+      <div class="row text-center">
+        <!-- Reason 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <img src="https://via.placeholder.com/80" alt="Quality Products" class="mb-3">
+              <h5 class="card-title">Premium Quality Products</h5>
+              <p class="card-text">
+                We provide only the best for your pets, from nutritious food to durable toys and grooming essentials.
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Reason 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <img src="https://via.placeholder.com/80" alt="Expert Team" class="mb-3">
+              <h5 class="card-title">Trusted Expertise</h5>
+              <p class="card-text">
+                Our team of pet care experts and veterinarians ensures top-notch advice and services for your furry friends.
+              </p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Reason 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <img src="https://via.placeholder.com/80" alt="Customer Support" class="mb-3">
+              <h5 class="card-title">Exceptional Support</h5>
+              <p class="card-text">
+                We’re here for you every step of the way with 24/7 customer support and a satisfaction guarantee.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Testimonials Section -->
+      <div class="mt-5">
+        <h3 class="text-center mb-4">What Our Customers Say</h3>
+        <div class="row">
+          <!-- Testimonial 1 -->
+          <div class="col-md-4">
+            <blockquote class="blockquote text-center">
+              <p>"Pawfect has been a lifesaver! Their products and advice have transformed my dog's health and happiness."</p>
+              <footer class="blockquote-footer">Sarah W., <cite title="Source Title">Happy Dog Mom</cite></footer>
+            </blockquote>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="col-md-4">
+            <blockquote class="blockquote text-center">
+              <p>"I can always trust Pawfect to deliver the best. My cat loves their toys and treats!"</p>
+              <footer class="blockquote-footer">Jason L., <cite title="Source Title">Cat Enthusiast</cite></footer>
+            </blockquote>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="col-md-4">
+            <blockquote class="blockquote text-center">
+              <p>"Their customer service is amazing! They genuinely care about pets and their owners."</p>
+              <footer class="blockquote-footer">Emily R., <cite title="Source Title">Proud Pet Parent</cite></footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p>&copy; 2024 Drools Pet Store. All rights reserved.</p>
+      <a href="https://www.facebook.com" target="_blank" class="text-white me-2">Facebook</a>
+      <a href="https://www.twitter.com" target="_blank" class="text-white me-2">Twitter</a>
+      <a href="https://www.instagram.com" target="_blank" class="text-white me-2">Instagram</a>
+      <a href="https://www.linkedin.com" target="_blank" class="text-white">LinkedIn</a>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Drools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    /* Contact Us Section Styling */
+    .contact-section {
+      position: relative;
+      background: url('https://via.placeholder.com/1200x800/0000FF/808080?text=Contact+Us+Background') no-repeat center center;
+      background-size: cover;
+      padding: 80px 0;
+      color: white;
+    }
+
+    .contact-section h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    .contact-section p {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.2rem;
+    }
+
+    .contact-form {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-primary {
+      background-color: #ff6f61; /* Same red as followers button */
+      border: none;
+    }
+
+    .btn-primary:hover {
+      background-color: #e65c50;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Contact Us Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Have questions or need assistance? We’re here to help!</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form class="contact-form">
+            <!-- Name Field -->
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <!-- Email Field -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Subject Field -->
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="Enter subject" required>
+            </div>
+
+            <!-- Message Field -->
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Write your message" required></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Drools</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    /* Contact Us Section Styling */
+    .contact-section {
+      position: relative;
+      background: url('https://via.placeholder.com/1200x800/0000FF/808080?text=Contact+Us+Background') no-repeat center center;
+      background-size: cover;
+      padding: 80px 0;
+      color: white;
+    }
+
+    .contact-section h2 {
+      font-size: 2.5rem;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    .contact-section p {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.2rem;
+    }
+
+    /* Form Styling */
+    .form-control {
+      background-color: rgba(255, 255, 255, 0.8);
+      border: none;
+      padding: 5px;
+      font-size: 50%;
+      border-radius: 2px;
+      width: 100px;
+      height: 10px;
+    }
+
+    .form-control:focus {
+      outline: none;
+      box-shadow: 0 0 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-primary {
+      background-color: #ff6f61; /* Same red as followers button */
+      border: none;
+      font-size: 1rem;
+      padding: 10px 20px;
+      border-radius: 25px;
+    }
+
+    .btn-primary:hover {
+      background-color: #e65c50;
+    }
+    text{
+      height: 100px
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Contact Us Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p>Have questions or need assistance? We’re here to help!</p>
+
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <!-- Name Field -->
+            <div class="mb-3">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <!-- Email Field -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Subject Field -->
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="Enter subject" required>
+            </div>
+
+            <!-- Message Field -->
+            <div class="mb-3">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea class="form-control" id="message" rows="1" placeholder="Write your message"></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Videos in a Row</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+  <style>
+    .video-container {
+      margin-bottom: 20px; /* Optional: Add space between rows on smaller screens */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <h2 class="text-center mb-4">Our Videos</h2>
+    <div class="row">
+      <!-- Video 1 -->
+      <div class="col-md-4 video-container">
+        <iframe 
+          width="100%" 
+          height="215" 
+          src="https://www.youtube.com/embed/tgbNymZ7vqY" 
+          title="Video 1" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Video 2 -->
+      <div class="col-md-4 video-container">
+        <iframe 
+          width="100%" 
+          height="215" 
+          src="https://www.youtube.com/embed/tgbNymZ7vqY" 
+          title="Video 2" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- Video 3 -->
+      <div class="col-md-4 video-container">
+        <iframe 
+          width="100%" 
+          height="215" 
+          src="https://www.youtube.com/embed/tgbNymZ7vqY" 
+          title="Video 3" 
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+

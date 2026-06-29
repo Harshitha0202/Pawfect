@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<style>
+    body{
+    background-image:url('https://t3.ftcdn.net/jpg/06/90/50/04/360_F_690500467_iqTV0sR9NxJiTyBRiewiUhjCWdIJnqqa.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; 
+    width: 100%;
+}
+</style>
+<body>
+  <section id="booking">
+    <div class="container">
+        <h2 style="color: khaki;font-size: 30px;"><b>Book an Appointment</b></h2>
+        <p  style="font-size: 25px;color: whitesmoke;"class="lead">Schedule a Pawfect grooming session for your dog at a convenient time.</p>
+        <form style="font-size: 30px;">
+            <label style="color: black;" for="ownerName">Owner Name</label>
+            <input type="text"id="ownerName" placeholder="Enter your name" required><br>
+            <label  style="color: black;"for="dogName">Dog Name</label>
+            <input type="text" id="dogName" placeholder="Enter your dog name"><br>
+            <label style="color: black;" for="phone">Phone Num:</label>
+            <input type="tel"id="phone" placeholder="Enter your phone number" required><br>
+            <label style="color: black;" for="email">Mail Address :</label>
+            <input type="email"id="email" placeholder="Enter your email" required><br>
+            <label style="color: black;" for="service">Select Service</label>
+        </form>
+        <select id="service"required>
+        <option selected disabled>Select the service</option>
+        <option value="bath-brush">Bath & Brush</option>
+        <option value="full-groom">Full Groom</option>            
+        <option value="nail-trimming">Nail Trimming</option>                
+        <option value="deshedding">De-shedding Treatment</option>
+        <option value="teeth-cleaning">Teeth Cleaning</option>
+        <option value="puppy-grooming">Puppy Grooming</option>
+        </select><br>
+        <label style="color: black; font-size: 30px;"for="date" style="font-size: 30px;" class="form-label">Preferred Date</label>
+        <input type="date" class="form-control" id="date" required><br>
+        <label style="color: black;font-size: 30px;" for="time"  style="font-size: 30px;"class="form-label">Preferred Time</label>
+        <input type="time" class="form-control" id="time" required><br>
+        <label style="color: black;font-size: 30px;" for="notes"  style="font-size: 30px;"class="form-label">Additional Notes</label>
+        <textarea class="form-control" id="notes" rows="4" placeholder="Any special instructions or information about your dog"></textarea>
+        <br><a  href="https://cdn.prod.website-files.com/5ef0df6b9272f7410180a013/60c0e28575cd7c21701806fd_q1cunpuhbdreMPFRSFLyfUXNzpqv_I5fz_plwv6gV3sMNXwUSPrq88pC2iJijEV7wERnKXtdTA0eE4HvdnntGo9AHAWn-IcMPKV-rZw1v75vlTEoLF4OdNqsRb7C6r7Mvzrm7fe4.png"> <button   type="submit" class="btn btn-primary btn-lg w-100">Submit</button> </a>
+    </div>
+  </section><br>
+</body>
